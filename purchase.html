@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bike Shop</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <style>
+      html,
+      body {
+        width: 100%;
+        overflow-x: hidden;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+        font-family:
+          InterRegular, NotoSansDevanagariRegular, "Helvetica Neue", Helvetica,
+          Arial, sans-serif;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      .nav-color {
+        background-color: white;
+        box-shadow:
+          #4f3267 0px 0px 3px 0px,
+          #4f3267 0px 0px 1px 0px;
+      }
+
+      .nav-item a:hover {
+        color: #48629c;
+      }
+
+      .footer {
+        background: #0a0a0a;
+        color: #ccc;
+        padding: 60px 0;
+      }
+
+      .footer h5,
+      .footer h6 {
+        color: #fff;
+        margin-bottom: 15px;
+      }
+
+      .footer ul li {
+        margin-bottom: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .footer ul li:hover {
+        color: #ffc107;
+      }
+
+      .social-icons span {
+        margin-right: 10px;
+        font-size: 18px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .social-icons span:hover {
+        color: #ffc107;
+      }
+
+      .footer hr {
+        border-color: #333;
+      }
+
+      .purchase-card {
+        background: #fff;
+        border-radius: 12px;
+        padding: 15px;
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        transition: 0.3s;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .purchase-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .purchase-card img {
+        width: 120px;
+        height: 80px;
+        object-fit: cover;
+        border-radius: 8px;
+      }
+
+      .status {
+        font-size: 12px;
+        padding: 5px 10px;
+        border-radius: 20px;
+        color: #fff;
+      }
+
+      .delivered {
+        background: #28a745;
+      }
+
+      .pending {
+        background: #ffc107;
+        color: #000;
+      }
+
+      .cancelled {
+        background: #dc3545;
+      }
+
+      .price {
+        font-weight: bold;
+        color: #e63946;
+      }
+
+      @media (max-width: 768px) {
+        .purchase-card {
+          flex-direction: column;
+          text-align: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg nav-color">
+      <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img
+            src="https://www.tvsmotor.com/-/media/Feature/Header/TVSLogo-hr.svg"
+            alt="Logo"
+            width="130"
+            height="50"
+            class="d-inline-block align-text-top me-2"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">Products</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact US</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="purchase.html">My Purchases</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container py-5">
+      <h2 class="text-center mb-5" data-aos="fade-right">My Purchases</h2>
+
+      <div class="d-flex flex-column gap-4">
+        <div class="purchase-card" data-aos="fade-up">
+          <img
+            src="https://images.unsplash.com/photo-1609630875171-b1321377ee65"
+          />
+          <div class="flex-grow-1">
+            <h6>Apache RTR 160</h6>
+            <p class="text-muted mb-1">Order Date: 12 Mar 2026</p>
+            <span class="status delivered">Delivered</span>
+          </div>
+          <div class="text-end">
+            <p class="price">₹1,20,000</p>
+            <button class="btn btn-outline-dark btn-sm">View Details</button>
+          </div>
+        </div>
+
+        <div class="purchase-card" data-aos="fade-up">
+          <img
+            src="https://images.unsplash.com/photo-1625043484550-df60256f6ea5"
+          />
+          <div class="flex-grow-1">
+            <h6>Apache RR 310</h6>
+            <p class="text-muted mb-1">Order Date: 20 Mar 2026</p>
+            <span class="status pending">Pending</span>
+          </div>
+          <div class="text-end">
+            <p class="price">₹2,50,000</p>
+            <button class="btn btn-outline-dark btn-sm">Track Order</button>
+          </div>
+        </div>
+
+        <div class="purchase-card" data-aos="fade-up">
+          <img
+            src="https://images.unsplash.com/photo-1606458616525-129e7742d70b"
+          />
+          <div class="flex-grow-1">
+            <h6>TVS Raider 125</h6>
+            <p class="text-muted mb-1">Order Date: 05 Mar 2026</p>
+            <span class="status cancelled">Cancelled</span>
+          </div>
+          <div class="text-end">
+            <p class="price">₹1,00,000</p>
+            <button class="btn btn-outline-dark btn-sm">Reorder</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-3">
+            <h5>TVS</h5>
+            <p>Premium bikes with performance, style, and innovation.</p>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6>Vehicles</h6>
+            <ul class="list-unstyled">
+              <li>Apache RTR</li>
+              <li>RR 310</li>
+              <li>Raider 125</li>
+              <li>Electric</li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6>Services</h6>
+            <ul class="list-unstyled">
+              <li>Test Ride</li>
+              <li>EMI Options</li>
+              <li>Maintenance</li>
+              <li>Support</li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6>Company</h6>
+            <ul class="list-unstyled">
+              <li>About Us</li>
+              <li>Careers</li>
+              <li>News</li>
+              <li>Contact</li>
+            </ul>
+          </div>
+
+          <div class="col-md-3">
+            <h6>Contact</h6>
+            <p>📍 Madurai, Tamil Nadu</p>
+            <p>📞 +91 9876543210</p>
+            <p>✉ info@TVS.com</p>
+
+            <!-- SOCIAL -->
+            <div class="social-icons mt-3">
+              <span>🌐</span>
+              <span>📘</span>
+              <span>📸</span>
+              <span>▶</span>
+            </div>
+          </div>
+        </div>
+
+        <hr class="mt-4" />
+
+        <div class="text-center">
+          <p class="mb-0">© 2026 TVS. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({});
+    </script>
+  </body>
+</html>

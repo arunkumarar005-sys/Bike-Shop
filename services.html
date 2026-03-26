@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bike Shop</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <style>
+      html,
+      body {
+        width: 100%;
+        overflow-x: hidden;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+        font-family:
+          InterRegular, NotoSansDevanagariRegular, "Helvetica Neue", Helvetica,
+          Arial, sans-serif;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      .nav-color {
+        background-color: white;
+        box-shadow:
+          #4f3267 0px 0px 3px 0px,
+          #4f3267 0px 0px 1px 0px;
+      }
+
+      .nav-item a:hover {
+        color: #48629c;
+      }
+
+      .footer {
+        background: #0a0a0a;
+        color: #ccc;
+        padding: 60px 0;
+      }
+
+      .footer h5,
+      .footer h6 {
+        color: #fff;
+        margin-bottom: 15px;
+      }
+
+      .footer ul li {
+        margin-bottom: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .footer ul li:hover {
+        color: #ffc107;
+      }
+
+      .social-icons span {
+        margin-right: 10px;
+        font-size: 18px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .social-icons span:hover {
+        color: #ffc107;
+      }
+
+      .footer hr {
+        border-color: #333;
+      }
+
+      .service-hero {
+        background: url("https://www.tvsmotor.com/our-service/our-products-and-offerings/-/media/Corporate/ServicePage/DOS/DOS-Proactive-Inspection.webp?iar=0&hash=C58087454887DB47BC856ED6C918390A")
+          center/cover;
+        height: 50vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        position: relative;
+      }
+
+      .service-hero::before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.6);
+      }
+
+      .service-hero h1 {
+        position: relative;
+        font-size: 40px;
+      }
+
+      .service-card {
+        background: #fff;
+        padding: 25px;
+        border-radius: 12px;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .service-card:hover {
+        transform: translateY(-10px);
+      }
+
+      .service-icon {
+        font-size: 40px;
+        margin-bottom: 15px;
+      }
+
+      .cta {
+        background: #000;
+        color: #fff;
+        padding: 50px 20px;
+        text-align: center;
+        border-radius: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg nav-color">
+      <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img
+            src="https://www.tvsmotor.com/-/media/Feature/Header/TVSLogo-hr.svg"
+            alt="Logo"
+            width="130"
+            height="50"
+            class="d-inline-block align-text-top me-2"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">Products</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact US</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="purchase.html">My Purchases</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="service-hero">
+      <h1>Our Services</h1>
+    </section>
+
+    <div class="container py-5">
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="fade-up">
+          <div class="service-card">
+            <div class="service-icon">🛠</div>
+            <h5>Bike Repair</h5>
+            <p>Professional repair services for all types of bikes.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="fade-up">
+          <div class="service-card">
+            <div class="service-icon">⚙</div>
+            <h5>Maintenance</h5>
+            <p>keep your bike in top condition.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="fade-up">
+          <div class="service-card">
+            <div class="service-icon">🎨</div>
+            <h5>Customization</h5>
+            <p>Modify your bike with custom parts and styling.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="fade-up">
+          <div class="service-card">
+            <div class="service-icon">🔋</div>
+            <h5>Battery Check</h5>
+            <p>Complete battery testing and replacement service.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="fade-up">
+          <div class="service-card">
+            <div class="service-icon">🛞</div>
+            <h5>Tyre Service</h5>
+            <p>Tyre replacement and wheel alignment services.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="fade-up">
+          <div class="service-card">
+            <div class="service-icon">🧼</div>
+            <h5>Bike Wash</h5>
+            <p>Premium wash and detailing for your bike.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container pb-5" data-aos="flip-left">
+      <div class="cta">
+        <h3>Need Service for Your Bike?</h3>
+        <p>Book your service appointment today</p>
+        <button class="btn btn-warning">Book Now</button>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-3">
+            <h5>TVS</h5>
+            <p>Premium bikes with performance, style, and innovation.</p>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6>Vehicles</h6>
+            <ul class="list-unstyled">
+              <li>Apache RTR</li>
+              <li>RR 310</li>
+              <li>Raider 125</li>
+              <li>Electric</li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6>Services</h6>
+            <ul class="list-unstyled">
+              <li>Test Ride</li>
+              <li>EMI Options</li>
+              <li>Maintenance</li>
+              <li>Support</li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6>Company</h6>
+            <ul class="list-unstyled">
+              <li>About Us</li>
+              <li>Careers</li>
+              <li>News</li>
+              <li>Contact</li>
+            </ul>
+          </div>
+
+          <div class="col-md-3">
+            <h6>Contact</h6>
+            <p>📍 Madurai, Tamil Nadu</p>
+            <p>📞 +91 9876543210</p>
+            <p>✉ info@TVS.com</p>
+
+            <div class="social-icons mt-3">
+              <span>🌐</span>
+              <span>📘</span>
+              <span>📸</span>
+              <span>▶</span>
+            </div>
+          </div>
+        </div>
+
+        <hr class="mt-4" />
+
+        <div class="text-center">
+          <p class="mb-0">© 2026 TVS. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({});
+    </script>
+  </body>
+</html>
